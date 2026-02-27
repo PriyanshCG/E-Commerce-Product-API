@@ -39,3 +39,8 @@ Update stock
 
 ### PUT /products/:id/price
 Update price
+
+
+
+### linkn for postman documantation
+https://documenter.getpostman.com/view/50839212/2sBXcHhyay
